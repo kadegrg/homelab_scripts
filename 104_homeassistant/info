@@ -1,0 +1,4 @@
+This VM was created using a Proxmox VE community helper script.
+
+
+"bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/vm/haos-vm.sh)"

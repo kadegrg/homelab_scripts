@@ -1,2 +1,36 @@
+# Local IDE/dev files
 /.idea/
 /.venv/
+
+# Real secrets
+.env
+*.env
+!.env.example
+!*_env.example
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+known_hosts
+
+# Backups / exports that may contain secrets
+*.backup
+*.bak
+*.tar
+*.tar.gz
+*.zip
+opnsense-config.xml
+config.xml
+
+# Service state
+work/
+conf/
+data/
+logs/
+postgres/
+redis/
+library/
+model-cache/
